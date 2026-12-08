@@ -1,0 +1,248 @@
+{
+  "title": "Registro presenze del laboratorio",
+  "description": "Consultazione e aggiornamento delle presenze, degli orari e delle attività del laboratorio didattico.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze",
+      "title": "Presenze",
+      "description": "Elenco giornaliero delle presenze e delle attività svolte nel laboratorio Lumo.",
+      "metrics": [
+        {
+          "label": "Presenze registrate",
+          "value": "8"
+        },
+        {
+          "label": "In corso",
+          "value": "2"
+        },
+        {
+          "label": "Uscite registrate",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Nubi",
+          "08:15",
+          "12:10",
+          "Esperimenti con carta"
+        ],
+        [
+          "12/05/2026",
+          "Vela",
+          "08:20",
+          "12:05",
+          "Costruzione di un piccolo ponte"
+        ],
+        [
+          "12/05/2026",
+          "Lumo",
+          "08:25",
+          "—",
+          "Osservazione delle ombre"
+        ],
+        [
+          "12/05/2026",
+          "Rugiada",
+          "08:30",
+          "12:15",
+          "Disegno di forme naturali"
+        ],
+        [
+          "12/05/2026",
+          "Brina",
+          "08:35",
+          "—",
+          "Semina in contenitori"
+        ],
+        [
+          "12/05/2026",
+          "Cometa",
+          "08:40",
+          "12:20",
+          "Prove con materiali riciclati"
+        ],
+        [
+          "12/05/2026",
+          "Ondina",
+          "08:45",
+          "12:25",
+          "Modellazione con argilla"
+        ],
+        [
+          "12/05/2026",
+          "Tiglio",
+          "08:50",
+          "12:30",
+          "Taccuino delle scoperte"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ]
+    },
+    {
+      "id": "attivita",
+      "title": "Attività svolte",
+      "description": "Registro delle attività didattiche completate e dei partecipanti coinvolti.",
+      "metrics": [
+        {
+          "label": "Attività registrate",
+          "value": "6"
+        },
+        {
+          "label": "In corso",
+          "value": "2"
+        },
+        {
+          "label": "Completate",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Attività",
+        "Partecipanti",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Esperimenti con carta",
+          "Nubi, Vela",
+          "Completata"
+        ],
+        [
+          "12/05/2026",
+          "Costruzione di un piccolo ponte",
+          "Vela, Lumo",
+          "Completata"
+        ],
+        [
+          "12/05/2026",
+          "Osservazione delle ombre",
+          "Lumo, Rugiada",
+          "In corso"
+        ],
+        [
+          "12/05/2026",
+          "Disegno di forme naturali",
+          "Rugiada, Brina",
+          "Completata"
+        ],
+        [
+          "12/05/2026",
+          "Semina in contenitori",
+          "Brina, Cometa",
+          "In corso"
+        ],
+        [
+          "12/05/2026",
+          "Prove con materiali riciclati",
+          "Cometa, Ondina",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Attività",
+        "Partecipanti",
+        "Stato"
+      ]
+    },
+    {
+      "id": "riepilogo-orari",
+      "title": "Riepilogo orari",
+      "description": "Consultazione degli orari di entrata e uscita per partecipante.",
+      "metrics": [
+        {
+          "label": "Righe registrate",
+          "value": "8"
+        },
+        {
+          "label": "Uscite presenti",
+          "value": "6"
+        },
+        {
+          "label": "Uscite da registrare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Nubi",
+          "08:15",
+          "12:10"
+        ],
+        [
+          "12/05/2026",
+          "Vela",
+          "08:20",
+          "12:05"
+        ],
+        [
+          "12/05/2026",
+          "Lumo",
+          "08:25",
+          "—"
+        ],
+        [
+          "12/05/2026",
+          "Rugiada",
+          "08:30",
+          "12:15"
+        ],
+        [
+          "12/05/2026",
+          "Brina",
+          "08:35",
+          "—"
+        ],
+        [
+          "12/05/2026",
+          "Cometa",
+          "08:40",
+          "12:20"
+        ],
+        [
+          "12/05/2026",
+          "Ondina",
+          "08:45",
+          "12:25"
+        ],
+        [
+          "12/05/2026",
+          "Tiglio",
+          "08:50",
+          "12:30"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita"
+      ]
+    }
+  ]
+}
